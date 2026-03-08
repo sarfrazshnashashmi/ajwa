@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajwa Bakers & Restaurant | Premium Pakistani Dining</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Library for Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="nav-logo">
+            <img src="assets/logo.png" alt="Ajwa Logo">
+            <span>AJWA</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="tel:+923000000000" class="btn btn-gold" style="padding: 10px 20px;">Order Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <h1 data-aos="fade-up">Taste the Tradition of <span>Ajwa</span></h1>
+        <p data-aos="fade-up" data-aos-delay="200">Bringing the authentic flavors of Pakistan to your table with a touch
+            of royal luxury.</p>
+        <div class="hero-btns" data-aos="fade-up" data-aos-delay="400">
+            <a href="#menu" class="btn btn-gold">Explore Menu</a>
+            <a href="#contact" class="btn btn-outline">Book a Table</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Our Story</h2>
+            <div class="divider"></div>
+            <p>Ajwa Bakers & Restaurant has been a symbol of taste and quality for over Two decades, serving Mirpur with
+                passion and excellence.</p>
+        </div>
+        <div style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;" data-aos="fade-right">
+                <p>From the sizzle of our BBQ to the richness of our Mithai, every dish is crafted using secret family
+                    recipes and the freshest ingredients. We believe in providing a dining experience that feels like
+                    royalty.</p>
+                <br>
+                <p>Join us for a journey of flavors that celebrate the heritage of Pakistani cuisine.</p>
+            </div>
+            <div style="flex: 1; min-width: 300px; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow);"
+                data-aos="fade-left">
+                <img src="assets/biryani.png" alt="Delicious Biryani" style="width: 100%; display: block;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="menu" style="background: #f9f9f9;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Our Specialties</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="menu-grid">
+                <!-- Restaurant -->
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card-img" style="background-image: url('assets/biryani.png');"></div>
+                    <div class="card-content">
+                        <h3>Main Course</h3>
+                        <p>Authentic Karahi, Handi, and Biryani prepared with royal spices.</p>
+                        <a href="restaurant.html" class="btn btn-gold w-100 mt-2"
+                            style="display: block; text-align: center; margin-top: 15px;">View Restaurant Menu</a>
+                    </div>
+                </div>
+                <!-- Fast Food -->
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=800');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Fast Food</h3>
+                        <p>Juicy Burgers, Crispy Pizza, and the best Zinger in town.</p>
+                        <a href="fastfood.html" class="btn btn-gold w-100 mt-2"
+                            style="display: block; text-align: center; margin-top: 15px;">View Fast Food Menu</a>
+                    </div>
+                </div>
+                <!-- Sweets -->
+                <div class="card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&q=80&w=800');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Ajwa Sweets</h3>
+                        <p>Traditional Mithai, Cakes, and Pastries for your celebrations.</p>
+                        <a href="sweets.html" class="btn btn-gold w-100 mt-2"
+                            style="display: block; text-align: center; margin-top: 15px;">View Sweets Menu</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Ajwa Bakers</h4>
+                    <p>Building Trust with Taste. The most trusted name in Mirpur for quality food and sweets.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="restaurant.html">Restaurant</a></li>
+                        <li><a href="fastfood.html">Fast Food</a></li>
+                        <li><a href="sweets.html">Sweets & Bakers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 Main Chowk, Mirpur, AK</li>
+                        <li>📞 +92 5827 440000</li>
+                        <li>✉️ info@ajwabakers.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Mon - Sun: 08:00 AM - 12:00 AM</li>
+                        <li>Friday: 02:00 PM - 12:00 AM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Ajwa Bakers & Restaurant. Designed with ❤️ for Mirpur.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+
+</html>

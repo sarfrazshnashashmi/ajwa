@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu | Ajwa Bakers & Restaurant</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-logo">
+            <img src="assets/logo.png" alt="Ajwa Logo">
+            <span>AJWA</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="restaurant.html" style="color: var(--secondary-color);">Restaurant</a></li>
+            <li><a href="fastfood.html">Fast Food</a></li>
+            <li><a href="sweets.html">Sweets</a></li>
+        </ul>
+        <a href="index.html#contact" class="btn btn-gold" style="padding: 10px 20px;">Order Now</a>
+    </nav>
+
+    <header class="hero"
+        style="min-height: 60vh; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/biryani.png');">
+        <h1 data-aos="fade-down">Restaurant Menu</h1>
+        <p data-aos="fade-up">Authentic Pakistani Heritage Cuisine</p>
+    </header>
+
+    <section class="container section-padding">
+        <div class="menu-grid">
+            <!-- Mutton Karahi -->
+            <div class="card" data-aos="fade-up">
+                <div class="card-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&q=80&w=800');">
+                </div>
+                <div class="card-content">
+                    <h3>Special Mutton Karahi</h3>
+                    <p>Braised mutton cooked in a traditional iron wok with fresh tomatoes and green chilies.</p>
+                    <span class="price">Rs. 2800 / KG</span>
+                </div>
+            </div>
+            <!-- Biryani -->
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-img" style="background-image: url('assets/biryani.png');"></div>
+                <div class="card-content">
+                    <h3>Special Ajwa Biryani</h3>
+                    <p>Fragrant basmati rice layered with tender meat and aromatic spices.</p>
+                    <span class="price">Rs. 850 / Plate</span>
+                </div>
+            </div>
+            <!-- BBQ Platter -->
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800');">
+                </div>
+                <div class="card-content">
+                    <h3>Mixed BBQ Platter</h3>
+                    <p>Seekh Kebab, Chicken Tikka, and Malai Boti served with mint chutney.</p>
+                    <span class="price">Rs. 3200 (Medium)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Ajwa Bakers</h4>
+                    <p>Building Trust with Taste. The most trusted name in Mirpur for quality food and sweets.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="restaurant.html">Restaurant</a></li>
+                        <li><a href="fastfood.html">Fast Food</a></li>
+                        <li><a href="sweets.html">Sweets & Bakers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 Main Chowk, Mirpur, AK</li>
+                        <li>📞 +92 5827 440000</li>
+                        <li>✉️ info@ajwabakers.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Mon - Sun: 08:00 AM - 12:00 AM</li>
+                        <li>Friday: 02:00 PM - 12:00 AM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Ajwa Bakers & Restaurant. Designed with ❤️ for Mirpur.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+</body>
+
+</html>
